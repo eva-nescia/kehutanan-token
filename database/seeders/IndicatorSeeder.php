@@ -13,15 +13,15 @@ class IndicatorSeeder extends Seeder
     public function run(): void
     {
         $rows = [
-            ['Pengunjung Kawasan Konservasi', '6.590.982', 'orang', 'Februari 2025', 'Data Kunjungan Konservasi'],
-            ['Produksi Kayu Bulat PBPH', '3.701.343,15', 'm³', 'Januari 2025', 'Laporan Produksi Hasil Hutan Kayu'],
-            ['Nilai Ekspor Produk Industri Kehutanan', '1.696.719.022,21', 'USD', 'Januari 2025', 'Statistik Ekspor Komoditas Kehutanan'],
-            ['Penyelesaian Sengketa Hutan', '197', 'kasus (P21)', 'Desember 2024', 'Data Penegakan Hukum Kehutanan'],
-            ['Jumlah Penyuluh Kehutanan', '10.259', 'orang', 'Desember 2024', 'Database Ketenagaan & Penyuluhan Kehutanan'],
-            ['Luas Kawasan Hutan Daratan dan Perairan', '125.541.298,80', 'Ha', 'Desember 2024', 'Neraca Sumber Daya Hutan Nasional'],
-            ['Luas Lahan Kritis', '12.744.925,32', 'Ha', 'Desember 2024', 'Pemetaan Lahan Kritis Nasional', 'Diperbarui tiap 5 tahun, ditinjau ulang tiap 2 tahun'],
-            ['Luas Kebakaran Hutan', '376.805,05', 'Ha', 'Desember 2024', 'Pemantauan SiPongi Karhutla'],
-            ['Luas Area Rehabilitasi', '56.221,76', 'Ha', 'Desember 2024', 'Realisasi Rehabilitasi Hutan dan Lahan'],
+            ['Pengunjung Kawasan Konservasi', '6.587.484', 'orang', '2025', 'Direktorat Pemanfaatan Jasa Lingkungan'],
+            ['Produksi Kayu Bulat PBPH', '61.903.082,42', 'm³', '2025', 'Data Kehutanan Triwulanan, BPS'],
+            ['Nilai Ekspor Produk Industri Kehutanan', '12.591.800.988,03', 'USD', '2024', 'Sekretariat Direktorat Jenderal Pengelolaan Hutan Lestarin'],
+            ['Jumlah Kasus yang Berhasil Ditangani Hingga P21 Berdasarkan Tipologi', '197', 'kasus (P21)', '31 Desember 2024', 'Sekretariat Direktorat Jenderal Penegakan Hukum Kehutanan'],
+            ['Jumlah Penyuluh Kehutanan (PNS), PKSM, PKS, dan PPPK', '9.870', 'orang', '2026 (Jan–Des 2026, tanpa tanggal pembaruan)', 'SIMP2SDM BP2SDM (pnylh_pns_pksm_pks)'],
+            ['Luas Kawasan Hutan Dan Kawasan Konservasi Perairan Indonesia Berdasarkan Surat Keterangan Menteri Lingkungan Hidup Dan Kehutanan', '120.219.978,80', 'Ha', '2024', 'Sekretariat Direktorat Jenderal Planologi Kehutanan'],
+            ['Luas Lahan Kritis', '12.294.321', 'Ha', '2024', 'Kepmenhut No. 406 Tahun 2025 (Lampiran III)'],
+            ['Luas Kebakaran Hutan', '202.010,96', 'Ha', 'Juli 2026', 'SIPONGI KEMENHUT'],
+            ['Luas Area Rehabilitasi', '217.974,42', 'Ha', '31 Desember 2024', 'Sekretariat Direktorat Jenderal PDASRH'],
         ];
 
         foreach ($rows as $r) {
