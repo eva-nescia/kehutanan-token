@@ -18,6 +18,24 @@
                 theme: {
                     extend: {
                         colors: {
+                            "surface-container-low": "#f2f3ff",
+                            "surface-container-lowest": "#ffffff",
+                            "outline-variant": "#c1c8c3",
+                            "primary-container": "#0f382a",
+                            "primary": "#002217",
+                            "secondary-container": "#82f5c1",
+                            "secondary": "#006c4a",
+                            "secondary-fixed": "#85f8c4",
+                            "on-primary-container": "#79a28f",
+                            "on-secondary-container": "#00714e",
+                            "outline": "#717974",
+                            "surface-container-high": "#e2e7ff",
+                            "on-surface": "#131b2e",
+                            "surface": "#faf8ff",
+                            "surface-container": "#eaedff",
+                            "on-primary": "#ffffff",
+                            "on-surface-variant": "#414844",
+                            "error": "#ba1a1a",
                             forest: {
                                 DEFAULT: '#0F382A',
                                 light: '#E8F5E9',
@@ -26,7 +44,8 @@
                             },
                         },
                         fontFamily: {
-                            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                            sans: ["Plus Jakarta Sans", "sans-serif"],
+                            mono: ["JetBrains Mono", "monospace"],
                         },
                     },
                 },
@@ -54,19 +73,15 @@
                 </a>
 
                 <nav class="hidden items-center gap-8 text-[15px] font-medium text-gray-200 md:flex">
-                    <a class="text-white transition-colors hover:text-white" href="#">Beranda</a>
-                    <a class="transition-colors hover:text-white" href="#katalog-data">Katalog Data</a>
+                    <a class="hover:text-white transition-colors" href="{{ route('home') }}">Beranda</a>
+                    <a class="hover:text-white transition-colors" href="{{ route('katalog') }}">Katalog Data</a>
                     <a class="transition-colors hover:text-white" href="#tentang">Tentang</a>
                 </nav>
 
-                <div class="relative w-64 lg:w-72">
-                    <span
-                        class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-[18px] text-gray-400">search</span>
-                    <input
-                        class="w-full rounded-lg border border-white/20 bg-white/10 py-2 pl-10 pr-4 text-sm text-white transition-all placeholder:text-gray-300 focus:border-white focus:bg-white focus:text-gray-900 focus:outline-none focus:placeholder:text-gray-400"
-                        placeholder="Cari data..."
-                        type="text">
-                </div>
+                <form action="{{ route('katalog') }}" method="GET" class="relative w-64 lg:w-72">
+                    <span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-[18px]">search</span>
+                    <input name="q" class="w-full bg-white/10 text-white placeholder-gray-300 text-sm rounded-lg pl-10 pr-4 py-2 border border-white/20 focus:outline-none focus:bg-white focus:text-gray-900 focus:placeholder-gray-400 focus:border-white transition-all" placeholder="Cari data..." type="text">
+                </form>
             </div>
         </header>
 

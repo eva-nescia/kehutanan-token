@@ -10,25 +10,15 @@
                 Akses data statistik kehutanan resmi yang terpadu, konsisten, dan mudah diverifikasi dalam satu portal.
             </p>
 
-            <div class="relative mt-8 w-full max-w-2xl shadow-sm">
-                <span
-                    class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[22px] text-gray-400">search</span>
-                <input
-                    class="w-full rounded-lg border border-gray-300 bg-white py-3.5 pl-12 pr-4 text-base text-gray-900 placeholder-gray-400 transition-all focus:border-transparent focus:outline-none focus:ring-2 focus:ring-[#0F382A]"
-                    id="hero-search"
-                    placeholder="Cari data indikator atau statistik kehutanan..."
-                    type="text">
-            </div>
-
             <div class="mt-6 flex flex-wrap items-center justify-center gap-8 text-sm text-gray-600">
                 <div class="flex items-center gap-2">
                     <span class="material-symbols-outlined text-[18px] text-[#2E7D32]">event</span>
-                    <span>Pembaruan terakhir: <strong class="font-semibold text-gray-900">31 Januari 2025</strong></span>
+                    <span>Pembaruan terakhir: <strong class="font-semibold text-gray-900">Februari 2025</strong></span>
                 </div>
                 <span class="hidden text-gray-300 sm:inline">•</span>
                 <div class="flex items-center gap-2">
                     <span class="material-symbols-outlined text-[18px] text-[#2E7D32]">analytics</span>
-                    <span>Jumlah indikator: <strong class="font-semibold text-gray-900">42 indikator</strong></span>
+                    <span>Jumlah indikator: <strong class="font-semibold text-gray-900">{{ $indicators->count() }} indikator</strong></span>
                 </div>
             </div>
         </div>
@@ -60,7 +50,7 @@
                         <div class="mt-5 flex items-center gap-3 border-t border-gray-100 pt-4">
                             <a
                                 class="flex-1 rounded bg-[#0F382A] px-3 py-2.5 text-center text-xs font-semibold text-white transition-colors hover:bg-[#09241b]"
-                                href="{{ $i->source_url }}">Lihat Sumber</a>
+                                href="{{ route('indikator.show', $i) }}">Lihat Sumber</a>
                             <button
                                 class="flex-1 rounded border border-gray-300 bg-white px-3 py-2.5 text-center text-xs font-semibold text-gray-700 hover:bg-gray-50">
                                 Unduh Data
@@ -69,6 +59,9 @@
                     </div>
                 @endforeach
             </div>
+                <div class="mt-10 text-center">
+                    <a href="{{ route('katalog') }}" class="inline-block rounded-lg border border-gray-300 px-6 py-3 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50">Lihat semua indikator</a>
+                </div>
         </div>
     </section>
 @endsection
