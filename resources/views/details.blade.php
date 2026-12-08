@@ -44,7 +44,7 @@
           <h3 class="text-sm font-bold uppercase tracking-wider text-primary border-b border-outline-variant/30 pb-2">Unduh &amp; Gunakan Data</h3>
           <div class="space-y-2.5">
                 @if (file_exists(public_path('downloads/' . $indicator->id . '.csv')))
-                <a href="{{ asset('downloads/' . $indicator->id . '.csv') }}" download class="w-full bg-primary hover:bg-primary-container text-on-primary text-sm font-semibold py-3 px-4 rounded-xl flex items-center justify-between transition-colors">
+                <a href="{{ route('indikator.unduh', $indicator) }}" class="w-full bg-primary hover:bg-primary-container text-on-primary text-sm font-semibold py-3 px-4 rounded-xl flex items-center justify-between transition-colors">
                 <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">table_view</span>Unduh Data (CSV)</span>
                 </a>
                 @endif

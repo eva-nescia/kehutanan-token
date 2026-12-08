@@ -18,3 +18,14 @@ Route::get('/katalog', function (Request $request) {
 
 Route::permanentRedirect('/forestix', '/');
 Route::permanentRedirect('/statistik', '/');
+
+Route::get('/indikator/{indicator}/unduh', function (Indicator $indicator) {
+    $path = public_path('downloads/' . $indicator->id . '.csv');
+    abort_unless(file_exists($path), 404);
+
+    return response()->download(
+        $path,
+        Str::slug($indicator->name) . '.csv',
+        ['Content-Type' => 'text/csv; charset=UTF-8']
+    );
+})->name('indikator.unduh');
