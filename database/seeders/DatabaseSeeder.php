@@ -16,5 +16,6 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $this->call(IndicatorSeeder::class);
+        $this->call(IndicatorValueSeeder::class);
     }
 }
