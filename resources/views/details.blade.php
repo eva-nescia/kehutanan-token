@@ -18,7 +18,7 @@
     </div>
 
     <!-- Title Banner -->
-    <section class="bg-surface-container-lowest border border-outline-variant/40 rounded-2xl p-6 shadow-sm">
+    <section class="bg-surface-container-lowest border border-outline-variant/100 rounded-2xl p-6 shadow-sm">
       <div class="flex flex-wrap items-center gap-2 mb-3">
         <span class="bg-primary text-on-primary text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded">Data Resmi</span>
         <span class="text-xs text-on-surface-variant font-mono">Data per: {{ $indicator->data_period }}</span>
@@ -26,13 +26,13 @@
       <h1 class="text-2xl md:text-3xl font-extrabold text-primary tracking-tight">
         {{ $indicator->name }}
       </h1>
-      <div class="mt-4 pt-3 border-t border-outline-variant/20 flex flex-wrap items-center gap-2 text-xs text-on-surface-variant">
+      <div class="mt-4 pt-3 border-t border-outline-variant/100 flex flex-wrap items-center gap-2 text-xs text-on-surface-variant">
         <span class="material-symbols-outlined text-[16px] text-secondary">menu_book</span>
         <span>Sumber Resmi: <strong class="text-primary font-semibold">{{ $indicator->source_name }}</strong></span>
       </div>
     </section>
 
-    <div class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-4">
+    <div class="bg-surface-container-lowest border border-outline-variant/100 rounded-xl p-4">
         <span class="text-[11px] font-bold uppercase text-on-surface-variant">{{ $indicator->name }}</span>
         <div class="text-2xl font-extrabold text-primary mt-1 font-mono">{{ $indicator->value }} {{ $indicator->unit }}</div>
         <span class="text-xs text-secondary font-medium">Data per: {{ $indicator->data_period }}</span>
@@ -40,7 +40,7 @@
 
       <!-- Right Sticky Action Panel (4 cols) -->
       <aside id="unduh" class="lg:col-span-4 space-y-5 lg:sticky lg:top-28">
-        <div class="bg-surface-container-lowest border border-outline-variant/50 rounded-2xl p-5 shadow-sm space-y-4">
+        <div class="bg-surface-container-lowest border border-outline-variant/100 rounded-2xl p-5 shadow-sm space-y-4">
           <h3 class="text-sm font-bold uppercase tracking-wider text-primary border-b border-outline-variant/30 pb-2">Unduh &amp; Gunakan Data</h3>
           <div class="space-y-2.5">
                 @if (file_exists(public_path('downloads/' . $indicator->id . '.csv')))
@@ -53,13 +53,13 @@
               <span>Salin Sumber Resmi</span>
             </button>
           </div>
-          <div class="bg-surface-container-low/70 border border-outline-variant/30 rounded-xl p-3 text-xs text-on-surface-variant leading-relaxed">
+          <div class="bg-surface-container-low/70 border border-outline-variant/1 rounded-xl p-3 text-xs text-on-surface-variant leading-relaxed">
             <div class="font-bold text-primary mb-1">Cara Mengutip Data Ini:</div>
             <p class="italic">Kementerian Kehutanan RI. {{ $indicator->name }}, data per {{ $indicator->data_period }}. Portal Satu Data Kehutanan, {{ $indicator->source_name }}.</p>
           </div>
         </div>
 
-        <div class="bg-surface-container-lowest border border-outline-variant/50 rounded-2xl p-5 shadow-sm space-y-3 text-sm">
+        <div class="bg-surface-container-lowest border border-outline-variant/100 rounded-2xl p-5 shadow-sm space-y-3 text-sm">
           <h3 class="text-sm font-bold uppercase tracking-wider text-primary border-b border-outline-variant/30 pb-2">Keterangan Resmi</h3>
           <div class="flex justify-between gap-2">
                 <span class="text-on-surface-variant">Sumber</span>
