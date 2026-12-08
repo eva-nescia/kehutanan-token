@@ -18,3 +18,4 @@ Route::get('/katalog', function (Request $request) {
 
 Route::permanentRedirect('/forestix', '/');
 Route::permanentRedirect('/statistik', '/');
+// KE-18: old portal addresses (/forestix, /statistik) redirect (301) to the single portal
