@@ -6,7 +6,7 @@
         <h1 class="text-2xl font-bold tracking-tight text-gray-900">Katalog Data</h1>
         <p class="mt-1.5 mb-8 text-sm text-gray-600">Semua indikator statistik kehutanan dalam satu portal.</p>
 
-        <div class="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+        <div class="overflow-x-auto rounded-lg border border-gray-500 bg-white">
             <table class="w-full text-left text-sm">
                 <thead class="bg-gray-50 text-xs font-bold uppercase text-gray-700">
                     <tr>

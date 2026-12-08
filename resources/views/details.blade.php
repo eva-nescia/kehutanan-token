@@ -5,16 +5,12 @@
     <!-- Breadcrumb & Back Link -->
     <div class="flex flex-wrap items-center justify-between gap-4">
       <nav class="flex items-center gap-2 text-xs text-on-surface-variant">
-        <a href="../932d7b0d02d64e4e9f52b5194466b980/index.html" class="hover:text-primary font-medium">Beranda</a>
+        <a href="{{ route('home') }}" class="hover:text-primary font-medium">Beranda</a>
         <span>/</span>
-        <a href="../11b3b894b3844af1892933859a7db96e/index.html" class="hover:text-primary font-medium">Katalog Data</a>
+        <a href="{{ route('katalog') }}" class="hover:text-primary font-medium">Katalog Data</a>
         <span>/</span>
-        <span class="text-primary font-semibold">Pengunjung Taman Nasional</span>
+        <span class="text-primary font-semibold">{{ $indicator->name }}</span>
       </nav>
-      <a href="../11b3b894b3844af1892933859a7db96e/index.html" class="inline-flex items-center gap-1.5 text-xs font-semibold text-secondary hover:underline">
-        <span class="material-symbols-outlined text-[16px]">arrow_back</span>
-        <span>Kembali ke Katalog Data</span>
-      </a>
     </div>
 
     <!-- Title Banner -->

@@ -75,7 +75,6 @@
                 <nav class="hidden items-center gap-8 text-[15px] font-medium text-gray-200 md:flex">
                     <a class="hover:text-white transition-colors" href="{{ route('home') }}">Beranda</a>
                     <a class="hover:text-white transition-colors" href="{{ route('katalog') }}">Katalog Data</a>
-                    <a class="transition-colors hover:text-white" href="#tentang">Tentang</a>
                 </nav>
 
                 <form action="{{ route('katalog') }}" method="GET" class="relative w-64 lg:w-72">
